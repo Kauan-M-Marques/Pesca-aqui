@@ -1,0 +1,203 @@
+body {
+    background-color: rgb(252, 252, 252);
+}
+.d-flex{
+    margin-bottom: 7px;
+}
+.img-logo{
+    border-radius: 100%;
+}
+.container-fluid {
+    background-color: rgb(0, 147, 206);
+}
+.nav-link{
+    color: rgb(254, 255, 255);
+}
+.nav-link:hover{
+    color: rgb(0, 80, 138);
+}
+.destaque-pesca {
+    background-color: rgb(224, 246, 255);
+    padding: 40px;
+    margin: 30px auto;
+    width: 90%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.texto-pesca {
+    min-width: 280px;
+}
+.texto-pesca h2 {
+    color: rgb(5, 111, 153);
+    font-size: 46px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+.texto-pesca p {
+    max-width: 650px;
+    margin-bottom: 15px;
+}
+.subtitulo {
+    color: rgb(0, 147, 206);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.card-pesca {
+    flex: 1;
+    min-width: 250px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid rgb(0, 147, 206);
+    box-shadow: 0 8px 20px rgb(5, 111, 153);
+    overflow: hidden;
+}
+.card-pesca img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card-pesca h3 {
+    color: rgb(0, 147, 206);
+    margin-bottom: 10px;
+}
+.card-pesca p {
+    margin-bottom: 0;
+}
+.texto-pesca h2 {
+    font-size: 35px;
+}
+.card-pesca {
+    text-align: left;
+}
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card-title {
+    color: rgb(0, 147, 206);
+    font-weight: bold;
+}
+.card:hover{
+    background-color: #a1dcff;
+    color: white;
+    transform: scale(1.1);
+}
+.card-body {
+    padding: 20px;
+}
+.carousel-control-prev, .carousel-control-next {
+    width: 5%;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: rgb(5, 111, 153);
+    border-radius: 50%;
+    padding: 20px;
+}
+footer {
+    background-color: rgb(5, 111, 153);
+    color: white;
+    padding: 15px 30px;
+    margin-top: 35px;
+    font-size: 13px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.footer-centro {
+    text-align: center;
+}
+.footer-direita {
+    text-align: right;
+}
+footer h5 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+footer p {
+    margin: 3px 0;
+}
+.rios-capa {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: rgb(224, 246, 255);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+.rios-texto h1 {
+    color: rgb(5, 111, 153);
+    font-size: 38px;
+    font-weight: bold;
+}
+.rios-imagem img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+.rios-introducao {
+    max-width: 850px;
+    margin: 45px auto;
+    text-align: center;
+}
+.rios-introducao h2, .secao h2 {
+    color: rgb(5, 111, 153);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.rios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.rios-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(183, 222, 238);
+    padding: 18px;
+    border-radius: 10px;
+}
+.rios-item img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.rios-item h3 {
+    color: rgb(0, 147, 206);
+}
+#peixemar, #varaimg {
+    width: 200px;
+}
+button:hover {
+background-color: #b6ddf3;;
+color: white;
+transform: scale(1.1);
+}
+#nohover1:hover, #nohover2:hover, #nohover3:hover, #nohover4:hover, #nohover5:hover, #nohover6:hover{
+    transform: scale(1.0);
+    background-color: #fff;
+    color: black;
+}
+.rios-item:hover{
+    transform: scale(1.05);
+}

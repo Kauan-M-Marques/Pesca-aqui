@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <title>Pesca Aqui Iscas</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <img class="img-logo" src="imgs/LOGO.png" alt="imagem_logo" title="imagem_logo">
+      <img class="nome" src="imgs/NOME.png" alt="imagem_nome" title="imagem_nome" height="100" width="100">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="especies.html">Espécies</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lugares</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rios.html">Água doce</a></li>
+            <li><a class="dropdown-item" href="mar.html">Água salgada</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Materiais</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="iscas.html">Iscas</a></li>
+            <li><a class="dropdown-item" href="varas.html">Varas de pesca</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar"/>
+        <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+  <main>
+    <section class="rios-capa container">
+      <div class="rios-texto">
+        <p class="subtitulo">ISCAS</p>
+        <h1>Escolha a isca ideal</h1>
+        <p>As iscas são utilizadas para atrair os peixes e aumentar as chances de captura. Existem diversos tipos, desde alimentos naturais, como minhocas, camarões e milho, até iscas artificiais que imitam pequenos peixes e outros animais aquáticos. A escolha depende da espécie desejada, do ambiente e da modalidade de pesca.</p>
+      </div>
+      <div class="rios-imagem">
+        <img id="varaimg" src="imgs/iscas.jpg" alt="Imagem de iscas" >
+      </div>
+    </section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Tipos de iscas</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+              <div class="card h-100">
+                  <img src="imgs/minhoca.jpg" class="card-img-top" alt="minhoca">
+                  <div class="card-body">
+                    <h5 class="card-title">Iscas naturais</h5>
+                    <p class="card-text">São alimentos de origem animal ou vegetal, como minhocas, camarões, milho e pedaços de peixe. São utilizadas para atrair diferentes espécies.</p>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="imgs/artificial.webp" class="card-img-top" alt="isca artificial">
+              <div class="card-body">
+                <h5 class="card-title">Iscas artificiais</h5>
+                <p class="card-text">São produzidas com materiais como plástico, metal e madeira. Imitam pequenos animais e movimentos que despertam o interesse dos peixes.</p>
+              </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imgs/massa.jpg" class="card-img-top" alt="massa">
+            <div class="card-body">
+              <h5 class="card-title">Iscas de massa</h5>
+              <p class="card-text">Preparadas com ingredientes como farinha, ração e outros alimentos. São bastante utilizadas na pesca de tilápias, carpas e pacus</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container my-5" id="especies">
+  <h2 class="text-center mb-4">Tipos de iscas e peixes indicados</h2>
+  <p>Existem diferentes tipos de iscas utilizadas na pesca, cada uma com características próprias para atrair determinadas espécies. A escolha depende do peixe desejado, do ambiente e da modalidade de pescaria.</p>
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered">
+      <thead>
+        <tr>
+          <th>Tipo de isca</th>
+          <th>Características</th>
+          <th>Peixes indicados</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Isca natural</td>
+          <td>Utiliza alimentos ou pequenos animais para atrair os peixes.</td>
+          <td>Tilápia, pacu, pintado e corvina.</td>
+        </tr>
+        <tr>
+          <td>Isca artificial de superfície</td>
+          <td>Trabalha na superfície da água, imitando pequenos animais em movimento.</td>
+          <td>Tucunaré, traíra e dourado.</td>
+        </tr>
+        <tr>
+          <td>Isca artificial de meia-água</td>
+          <td>Afunda pouco e imita peixes pequenos nadando.</td>
+          <td>Tucunaré, robalo e dourado.</td>
+        </tr>
+        <tr>
+          <td>Isca artificial de fundo</td>
+          <td>Trabalha nas partes mais profundas da água.</td>
+          <td>Pintado, pacu e garoupa.</td>
+        </tr>
+        <tr>
+          <td>Isca de massa</td>
+          <td>Feita com misturas de farinha, ração e outros ingredientes.</td>
+          <td>Carpa, tilápia e pacu.</td>
+        </tr>
+        <tr>
+          <td>Isca viva</td>
+          <td>Utiliza pequenos peixes ou camarões vivos para atrair predadores.</td>
+          <td>Robalo, tucunaré e traíra.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">iscas populares</h2>
+      <div class="rios-lista">
+        <div class="rios-item">
+          <img src="imgs/minhoca.jpg" alt="Minhoca">
+          <div> <h3>Minhoca</h3>
+            <p>Uma das iscas naturais mais tradicionais. Pode atrair tilápias, lambaris, bagres e diversas outras espécies de água doce<p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/meia.webp" alt="Isca meia água">
+          <div> <h3>Isca meia-água</h3>
+            <p>Imita pequenos peixes e trabalha em profundidades intermediárias. É bastante utilizada para tucunarés, robalos e traíras.</p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/camaraoisca.jpg" alt="camarão">
+          <div> <h3>Camarão</h3>
+            <p>Muito utilizado na pesca marítima, principalmente para atrair robalos, pescadas e outras espécies costeiras.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="text-center my-5">
+      <a href="index.html"><button type="button" class="btn btn-primary">Voltar ao início</button></a>
+      <a href="mar.html"><button type="button" class="btn btn-primary">Descubra como pescar no mar</button></a>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-esquerda">
+        <p>Orientadora: Débora</p>
+        <p>Informática para Internet</p>
+        <p>ETEC Antônio Furlan</p>
+      </div>
+      <div class="footer-centro">
+        <h5>Pesca Aqui</h5>
+        <p>Um guia para conhecer melhor a pesca no Brasil.</p>
+        <p>Desenvolvido por Kauan M. Marques</p>
+      </div>
+      <div class="footer-direita">
+        <p>2026 Pesca Aqui</p>
+        <p>Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

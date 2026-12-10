@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <title>Pesca Aqui - Espécies</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <img class="img-logo" src="imgs/LOGO.png" alt="imagem_logo" title="imagem_logo">
+      <img class="nome" src="imgs/NOME.png" alt="imagem_nome" title="imagem_nome" height="100" width="100">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="especies.html">Espécies</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lugares</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rios.html">Água doce</a></li>
+            <li><a class="dropdown-item" href="mar.html">Água salgada</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Materiais</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="iscas.html">Iscas</a></li>
+            <li><a class="dropdown-item" href="varas.html">Varas de pesca</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar"/>
+        <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+
+    <main>
+        <section class="rios-capa container">
+            <div class="rios-texto">
+                <p class="subtitulo">ESPÉCIES</p>
+                <h1>Conheça os peixes do Brasil</h1>
+                <p>O Brasil possui uma grande diversidade de peixes, encontrados em rios, lagos, represas e mares. Cada espécie apresenta características próprias, como tamanho, alimentação e habitat. Conhecer esses animais ajuda a entender melhor os ambientes aquáticos e a escolher os equipamentos e as iscas adequadas para cada tipo de pescaria.</p>
+            </div>
+            <div class="rios-imagem">
+                <img id="peixemar" src="imgs/especies.jpg" alt="Peixes de diferentes espécies">
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Onde vivem as espécies</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="imgs/agua-doce.jpg" class="card-img-top" alt="Peixes de água doce">
+                        <div class="card-body">
+                            <h5 class="card-title">Água doce</h5>
+                            <p class="card-text">São espécies que vivem em rios, lagos e represas. Alguns exemplos são tilápia, tucunaré, pacu e pintado.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="imgs/agua-salgada.jpg" class="card-img-top" alt="Peixes de água salgada">
+                        <div class="card-body">
+                            <h5 class="card-title">Água salgada</h5>
+                            <p class="card-text">Vivem nos mares e oceanos. Entre as espécies conhecidas estão robalo, corvina, sardinha e garoupa.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="imgs/agua-salobra.jpg" class="card-img-top" alt="Ambiente de água salobra">
+                        <div class="card-body">
+                            <h5 class="card-title">Água salobra</h5>
+                            <p class="card-text">É encontrada em locais onde a água doce dos rios se mistura com a água salgada do mar, como estuários e manguezais. O robalo é um exemplo de peixe encontrado nesses ambientes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container my-5" id="especies">
+            <h2 class="text-center mb-4">Espécies de peixes brasileiras</h2>
+            <p>Confira algumas espécies encontradas no Brasil, suas principais características e os ambientes onde costumam viver.</p>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Peixe</th>
+                            <th>Características</th>
+                            <th>Onde encontrar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tilápia</td>
+                            <td>Peixe de água doce bastante conhecido na pesca e na criação comercial.</td>
+                            <td>Lagos, represas e pesqueiros.</td>
+                        </tr>
+                        <tr>
+                            <td>Tucunaré</td>
+                            <td>Peixe predador conhecido pela pesca esportiva.</td>
+                            <td>Rios, lagos e represas.</td>
+                        </tr>
+                        <tr>
+                            <td>Pacu</td>
+                            <td>Peixe de água doce que possui alimentação variada, incluindo frutos e sementes.</td>
+                            <td>Rios, lagoas e pesqueiros.</td>
+                        </tr>
+                        <tr>
+                            <td>Pintado</td>
+                            <td>Peixe de couro que possui manchas escuras pelo corpo.</td>
+                            <td>Rios de maior profundidade.</td>
+                        </tr>
+                        <tr>
+                            <td>Robalo</td>
+                            <td>Peixe predador muito procurado na pesca esportiva.</td>
+                            <td>Manguezais, estuários e regiões costeiras.</td>
+                        </tr>
+                        <tr>
+                            <td>Corvina</td>
+                            <td>Peixe de carne branca, comum na pesca e na alimentação.</td>
+                            <td>Praias e fundos arenosos.</td>
+                        </tr>
+                        <tr>
+                            <td>Garoupa</td>
+                            <td>Peixe de corpo robusto, geralmente associado a ambientes rochosos.</td>
+                            <td>Costões rochosos e recifes.</td>
+                        </tr>
+                        <tr>
+                            <td>Sardinha</td>
+                            <td>Peixe de pequeno porte que costuma formar grandes cardumes.</td>
+                            <td>Águas costeiras e oceânicas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Conheça algumas espécies</h2>
+            <div class="rios-lista">
+                <div class="rios-item">
+                    <img src="imgs/tilapia.jpeg" alt="Tilápia">
+                    <div>
+                        <h3>Tilápia</h3>
+                        <p>A tilápia é um peixe de água doce muito comum em pesqueiros, lagos e represas. É conhecida por sua adaptação a diferentes ambientes e por sua importância na criação comercial.</p>
+                    </div>
+                </div>
+                <div class="rios-item">
+                    <img src="imgs/tucunare.png" alt="Tucunaré">
+                    <div>
+                        <h3>Tucunaré</h3>
+                        <p>O tucunaré é um peixe predador bastante procurado na pesca esportiva. Costuma viver em rios, lagos e represas, alimentando-se principalmente de outros peixes.</p>
+                    </div>
+                </div>
+                <div class="rios-item">
+                    <img src="imgs/robalo.jpeg" alt="Robalo">
+                    <div>
+                        <h3>Robalo</h3>
+                        <p>O robalo é encontrado em regiões costeiras, manguezais e estuários. É conhecido por sua força e por ser uma das espécies mais procuradas na pesca esportiva em água salgada e salobra.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center my-5">
+            <a href="index.html"><button type="button" class="btn btn-primary">Voltar ao início</button></a>
+            <a href="iscas.html"><button type="button" class="btn btn-primary">Conhecer as iscas</button></a>
+            <a href="mar.html"><button type="button" class="btn btn-primary">Descubra a pesca no mar</button></a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-esquerda">
+                <p>Orientadora: Débora</p>
+                <p>Informática para Internet</p>
+                <p>ETEC Antônio Furlan</p>
+            </div>
+            <div class="footer-centro">
+                <h5>Pesca Aqui</h5>
+                <p>Um guia para conhecer melhor a pesca no Brasil.</p>
+                <p>Desenvolvido por Kauan M. Marques</p>
+            </div>
+            <div class="footer-direita">
+                <p>2026 Pesca Aqui</p>
+                <p>Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

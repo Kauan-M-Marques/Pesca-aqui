@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <title>Pesca Aqui Varas</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <img class="img-logo" src="imgs/LOGO.png" alt="imagem_logo" title="imagem_logo">
+      <img class="nome" src="imgs/NOME.png" alt="imagem_nome" title="imagem_nome" height="100" width="100">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="especies.html">Espécies</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lugares</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rios.html">Água doce</a></li>
+            <li><a class="dropdown-item" href="mar.html">Água salgada</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Materiais</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="iscas.html">Iscas</a></li>
+            <li><a class="dropdown-item" href="varas.html">Varas de pesca</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar"/>
+        <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+  <main>
+    <section class="rios-capa container">
+      <div class="rios-texto">
+        <p class="subtitulo">VARAS DE PESCA</p>
+        <h1>Escolha sua vara ideal</h1>
+        <p>As varas de pesca são equipamentos fundamentais para realizar diferentes modalidades de pesca. Elas ajudam no lançamento das iscas, no controle da linha e na captura dos peixes. Existem diversos modelos, cada um desenvolvido para determinadas condições e espécies. Conhecer suas características é importante para escolher um equipamento que ofereça resistência, conforto e precisão durante a pescaria.</p>
+      </div>
+      <div class="rios-imagem">
+        <img id="varaimg" src="imgs/vara.webp" alt="Imagem de varas" >
+      </div>
+    </section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Tipos de varas</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+              <div class="card h-100">
+                  <img src="imgs/molinete.webp" class="card-img-top" alt="vara com molinete">
+                  <div class="card-body">
+                    <h5 class="card-title">Vara de molinete</h5>
+                    <p class="card-text">Possui o molinete instalado na parte inferior. É versátil, fácil de utilizar e indicada para iniciantes e pescadores experientes.</p>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="imgs/carretilha.jpg" class="card-img-top" alt="Vara com carretilha">
+              <div class="card-body">
+                <h5 class="card-title">Vara de carretilha</h5>
+                <p class="card-text">Possui a carretilha na parte superior e oferece bastante precisão nos arremessos. Muito utilizada na pesca esportiva.</p>
+              </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imgs/telescopica.webp" class="card-img-top" alt="vara telescópica">
+            <div class="card-body">
+              <h5 class="card-title">Vara telescópica</h5>
+              <p class="card-text">Pode ser recolhida em várias partes, facilitando o transporte. É utilizada em pescarias de diferentes ambientes..</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container my-5" id="especies">
+  <h2 class="text-center mb-4">Tipos de varas e peixes indicados</h2>
+  <p>Cada tipo de vara possui uma resistência diferente, sendo indicada para determinados tamanhos e espécies de peixes. Escolher a vara adequada ajuda a ter mais controle durante a pescaria e evita que o equipamento seja danificado.</p>
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered">
+      <thead>
+        <tr>
+          <th>Tipo de vara</th>
+          <th>Características</th>
+          <th>Peixes indicados</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ultraleve</td>
+          <td>Muito flexível e sensível, ideal para peixes pequenos.</td>
+          <td>Lambari, tilápia pequena e pequenos piaus.</td>
+        </tr>
+        <tr>
+          <td>Leve</td>
+          <td>Possui pouca resistência e oferece boa sensibilidade.</td>
+          <td>Tilápia, cará e pequenos tucunarés.</td>
+        </tr>
+        <tr>
+          <td>Média</td>
+          <td>Equilibra resistência e flexibilidade, sendo bastante versátil.</td>
+          <td>Traíra, tucunaré e pacu.</td>
+        </tr>
+        <tr>
+          <td>Média-pesada</td>
+          <td>Suporta peixes maiores e oferece mais força durante a briga.</td>
+          <td>Dourado, robalo e grandes tucunarés.</td>
+        </tr>
+        <tr>
+          <td>Pesada</td>
+          <td>Mais resistente, indicada para pescarias que exigem bastante força.</td>
+          <td>Pintado, pirarara e grandes peixes de couro.</td>
+        </tr>
+        <tr>
+          <td>Ultrapesada</td>
+          <td>Desenvolvida para enfrentar peixes muito grandes e fortes.</td>
+          <td>Pirarucu e grandes peixes oceânicos.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Outros modelos de vara</h2>
+      <div class="rios-lista">
+        <div class="rios-item">
+          <img src="imgs/varapraia.webp" alt="Vara de praia">
+          <div> <h3>Vara de praia</h3>
+            <p>Possui comprimento maior e é desenvolvida para realizar arremessos a distâncias maiores. Muito utilizada na pesca de corvinas, pampos e pescadas.</p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/fly.webp" alt="Vara de Fly fishing">
+          <div> <h3>Vara de Fly Fishing</h3>
+            <p>Utiliza linhas especiais e iscas artificiais chamadas moscas. É bastante conhecida na pesca de trutas e outras espécies esportivas.</p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/oceanica.webp" alt="Vara oceânica">
+          <div> <h3>Vara oceânica</h3>
+            <p>Construída para suportar condições mais exigentes, sendo utilizada na pesca embarcada de peixes marinhos de maior porte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="text-center my-5">
+      <a href="index.html"><button type="button" class="btn btn-primary">Voltar ao início</button></a>
+      <a href="iscas.html"><button type="button" class="btn btn-primary">Ver tipos de iscas</button></a>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-esquerda">
+        <p>Orientadora: Débora</p>
+        <p>Informática para Internet</p>
+        <p>ETEC Antônio Furlan</p>
+      </div>
+      <div class="footer-centro">
+        <h5>Pesca Aqui</h5>
+        <p>Um guia para conhecer melhor a pesca no Brasil.</p>
+        <p>Desenvolvido por Kauan M. Marques</p>
+      </div>
+      <div class="footer-direita">
+        <p>2026 Pesca Aqui</p>
+        <p>Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

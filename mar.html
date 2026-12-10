@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <title>Pesca Aqui Mar</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <img class="img-logo" src="imgs/LOGO.png" alt="imagem_logo" title="imagem_logo">
+      <img class="nome" src="imgs/NOME.png" alt="imagem_nome" title="imagem_nome" height="100" width="100">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="especies.html">Espécies</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lugares</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="rios.html">Água doce</a></li>
+            <li><a class="dropdown-item" href="mar.html">Água salgada</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Materiais</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="iscas.html">Iscas</a></li>
+            <li><a class="dropdown-item" href="varas.html">Varas de pesca</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar"/>
+        <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+      </form>
+    </div>
+  </nav>
+  <main>
+    <section class="rios-capa container">
+      <div class="rios-texto">
+        <p class="subtitulo">PESCA EM ÁGUA SALGADA</p>
+        <h1>Explore os mares brasileiros.</h1>
+        <p>O Brasil possui um litoral com mais de 7 mil quilômetros de extensão, oferecendo uma enorme diversidade de ambientes para a pesca. Suas praias, costões rochosos, manguezais e águas profundas abrigam diferentes espécies de peixes e animais marinhos.A pesca marítima pode ser praticada de diversas maneiras, desde a pesca simples na praia até modalidades realizadas em embarcações e no alto-mar. Conhecer cada ambiente é importante para escolher os equipamentos, as iscas e as técnicas mais adequadas.</p>
+      </div>
+      <div class="rios-imagem">
+        <img id="peixemar" src="imgs/mar.avif" alt="Imagem de um mar" >
+      </div>
+    </section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Tipos de ambientes nos mares</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+              <div class="card h-100">
+                  <img src="imgs/praia.avif" class="card-img-top" alt="Praia">
+                  <div class="card-body">
+                    <h5 class="card-title">Praias</h5>
+                    <p class="card-text">Regiões de areia próximas ao mar, onde é possível encontrar corvinas, betaras, pescadas e pampos. A pesca pode ser realizada diretamente da areia</p>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="imgs/rochosos.jpg" class="card-img-top" alt="Costões rochosos">
+              <div class="card-body">
+                <h5 class="card-title">Costões rochosos</h5>
+                <p class="card-text">Áreas formadas por pedras e rochas que servem de abrigo para garoupas, sargos, badejos e outros peixes. Exigem cuidado com ondas e escorregamentos.</p>
+              </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="imgs/manguezal.webp" class="card-img-top" alt="Manguezais">
+            <div class="card-body">
+              <h5 class="card-title">Manguezais</h5>
+              <p class="card-text">Ambientes onde rios encontram o mar. São áreas importantes para a alimentação e reprodução de diversas espécies, como robalos, tainhas e caranguejos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container my-5" id="especies">
+      <h2 class="text-center mb-4">Peixes encontrados nos mares brasileiros</h2>
+      <p>Os mares brasileiros possuem uma grande variedade de espécies. Algumas são conhecidas pela pesca esportiva, enquanto outras possuem grande importância para a alimentação e o comércio.</p>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+          <thead>
+            <tr>
+              <th>Peixe</th>
+              <th>Características</th>
+              <th>Onde encontrar</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Robalo</td>
+              <td>Peixe predador, bastante procurado na pesca esportiva.</td>
+              <td>Manguezais e estuários.</td>
+            </tr>
+            <tr>
+              <td>Corvina</td>
+              <td>Possui carne branca e é muito utilizada na culinária.</td>
+              <td>Praias e fundos arenosos.</td>
+            </tr>
+            <tr>
+              <td>Pescada</td>
+              <td>Peixe de carne delicada e importância comercial.</td>
+              <td>Águas costeiras e fundos marinhos.</td>
+            </tr>
+            <tr>
+              <td>Garoupa</td>
+              <td>Peixe de corpo robusto, geralmente encontrado próximo a rochas.</td>
+              <td>Costões e recifes.</td>
+            </tr>
+            <tr>
+              <td>Sardinha</td>
+              <td>Peixe pequeno que costuma formar grandes cardumes.</td>
+              <td>Águas costeiras e oceânicas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Regiões famosas para a pesca</h2>
+      <div class="rios-lista">
+        <div class="rios-item">
+          <img src="imgs/litoral-sp.jpeg" alt="Litoral Norte de São Paulo">
+          <div> <h3>Litoral norte de São Paulo</h3>
+            <p>Região que inclui Ubatuba, Caraguatatuba e São Sebastião. Possui praias, ilhas e costões, com espécies como robalos, pescadas, corvinas e garoupas.</p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/litoral-ba.jpg" alt="Litoral da Bahia">
+          <div> <h3>Litoral da Bahia</h3>
+            <p>Conhecido pelas águas tropicais, recifes e manguezais. É possível encontrar espécies como robalos, badejos, xaréus, pescadas e pargos.</p>
+          </div>
+        </div>
+        <div class="rios-item">
+          <img src="imgs/litoral-sc.jpeg" alt="liroral de Santa Catarina">
+          <div> <h3>Litoral de Santa Catarina</h3>
+            <p>Região bastante conhecida pela pesca de tainhas, corvinas, pescadas e outras espécies costeiras. Também possui tradição na pesca artesanal..</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="text-center my-5">
+      <a href="index.html"><button type="button" class="btn btn-primary">Voltar ao início</button></a>
+      <a href="especies.html"><button type="button" class="btn btn-primary">Conhecer melhor as espécies</button></a>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-esquerda">
+        <p>Orientadora: Débora</p>
+        <p>Informática para Internet</p>
+        <p>ETEC Antônio Furlan</p>
+      </div>
+      <div class="footer-centro">
+        <h5>Pesca Aqui</h5>
+        <p>Um guia para conhecer melhor a pesca no Brasil.</p>
+        <p>Desenvolvido por Kauan M. Marques</p>
+      </div>
+      <div class="footer-direita">
+        <p>2026 Pesca Aqui</p>
+        <p>Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
